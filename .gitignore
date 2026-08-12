@@ -1,0 +1,11 @@
+*.lua
+*.lua.lua
+*.lib
+*.lab
+to-encrypt/
+encrypted/
+release/
+release-test/
+*.log
+*.txt
+*dump*
